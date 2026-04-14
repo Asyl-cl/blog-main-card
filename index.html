@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blog Preview Card</title>
+</head>
+<body id="main">
+  <script>
+    const body = document.getElementById('main');
+    body.style.backgroundColor = '#F4D03F';
+    body.style.display = 'flex';
+    body.style.justifyContent = 'center';
+    body.style.alignItems = 'center';
+    body.style.minHeight = '100vh';
+    body.style.margin = '0';
+    body.style.fontFamily = 'Arial, sans-serif';
+    const card = document.createElement('div');
+    card.style.backgroundColor = 'white';
+    card.style.border = '1px solid #000';
+    card.style.borderRadius = '20px';
+    card.style.padding = '24px';
+    card.style.width = '320px';
+    card.style.boxShadow = '8px 8px 0px 0px #000'; 
+    const img = document.createElement('img');
+    img.src = './assets/images/illustration-article.svg';
+    img.style.width = '100%';
+    img.style.borderRadius = '10px';
+    img.style.marginBottom = '20px';
+    const tag = document.createElement('div');
+    tag.innerText = 'Learning';
+    tag.style.backgroundColor = '#F4D03F';
+    tag.style.padding = '4px 12px';
+    tag.style.borderRadius = '4px';
+    tag.style.fontWeight = 'bold';
+    tag.style.fontSize = '14px';
+    tag.style.width = 'fit-content';
+    tag.style.marginBottom = '15px';
+    const date = document.createElement('p');
+    date.innerText = 'Published 21 Dec 2023';
+    date.style.fontSize = '14px';
+    date.style.marginBottom = '15px';
+    const title = document.createElement('h1');
+    title.innerText = 'HTML & CSS foundations';
+    title.style.fontSize = '24px';
+    title.style.margin = '0 0 15px 0';
+    title.style.cursor = 'pointer';
+    const text = document.createElement('p');
+    text.innerText = 'These languages are the backbone of every website, defining structure, content, and presentation.';
+    text.style.color = '#7F7F7F';
+    text.style.fontSize = '16px';
+    text.style.lineHeight = '1.5';
+    text.style.marginBottom = '20px';
+    const authorWrap = document.createElement('div');
+    authorWrap.style.display = 'flex';
+    authorWrap.style.alignItems = 'center';
+    authorWrap.style.gap = '12px';
+    const avatar = document.createElement('img');
+    avatar.src = './assets/images/image-avatar.webp';
+    avatar.style.width = '32px';
+    avatar.style.height = '32px';
+    const name = document.createElement('span');
+    name.innerText = 'Greg Hooper';
+    name.style.fontWeight = 'bold';
+    name.style.fontSize = '14px';
+    authorWrap.appendChild(avatar);
+    authorWrap.appendChild(name);
+    card.appendChild(img);
+    card.appendChild(tag);
+    card.appendChild(date);
+    card.appendChild(title);
+    card.appendChild(text);
+    card.appendChild(authorWrap);
+    body.appendChild(card);
+  </script>
+</body>
+</html>
