@@ -63,15 +63,9 @@
     name.innerText = 'Greg Hooper';
     name.style.fontWeight = 'bold';
     name.style.fontSize = '14px';
-    authorWrap.appendChild(avatar);
-    authorWrap.appendChild(name);
-    card.appendChild(img);
-    card.appendChild(tag);
-    card.appendChild(date);
-    card.appendChild(title);
-    card.appendChild(text);
-    card.appendChild(authorWrap);
-    body.appendChild(card);
+    authorWrap.append(avatar, name);
+    card.append(img, tag, date, title, text, authorWrap);
+    body.append(card);
   </script>
 </body>
 </html>
